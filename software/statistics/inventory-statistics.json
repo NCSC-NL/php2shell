@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "as_of_date": "2026-11-18",
+  "as_of_date": "2026-12-01",
   "timezone": "UTC",
   "history_ref": "origin/main",
   "cves": [
@@ -11,8 +11,8 @@
   "day_selection": "inventory-updates",
   "current": {
     "counts": {
-      "tracked": 976,
-      "fixed": 218,
+      "tracked": 980,
+      "fixed": 222,
       "vulnerable": 211,
       "investigation": 92,
       "runtime_dependent": 240,
@@ -21,7 +21,7 @@
     },
     "by_cve": {
       "CVE-2026-109618": {
-        "fixed": 218,
+        "fixed": 222,
         "vulnerable": 211,
         "investigation": 92,
         "runtime_dependent": 240,
@@ -29,7 +29,7 @@
         "unknown": 1
       },
       "CVE-2026-109619": {
-        "fixed": 218,
+        "fixed": 222,
         "vulnerable": 209,
         "investigation": 93,
         "runtime_dependent": 239,
@@ -39,37 +39,6 @@
     }
   },
   "daily": [
-    {
-      "date": "2026-11-09",
-      "source": "a441677e609540476ce19bee9a645f7a76bf7135",
-      "counts": {
-        "tracked": 968,
-        "fixed": 205,
-        "vulnerable": 215,
-        "investigation": 93,
-        "runtime_dependent": 240,
-        "not_affected": 214,
-        "unknown": 1
-      },
-      "by_cve": {
-        "CVE-2026-109618": {
-          "fixed": 205,
-          "vulnerable": 215,
-          "investigation": 93,
-          "runtime_dependent": 240,
-          "not_affected": 214,
-          "unknown": 1
-        },
-        "CVE-2026-109619": {
-          "fixed": 205,
-          "vulnerable": 213,
-          "investigation": 94,
-          "runtime_dependent": 239,
-          "not_affected": 216,
-          "unknown": 1
-        }
-      }
-    },
     {
       "date": "2026-11-12",
       "source": "c1492abd300eb2ead2965f0d8c4101ad55b7d726",
@@ -102,8 +71,8 @@
       }
     },
     {
-      "date": "2026-11-18",
-      "source": "working-tree",
+      "date": "2026-11-19",
+      "source": "476e2cadabb5f6d4441e00984c62ade8b95afbbb",
       "counts": {
         "tracked": 976,
         "fixed": 218,
@@ -124,6 +93,37 @@
         },
         "CVE-2026-109619": {
           "fixed": 218,
+          "vulnerable": 209,
+          "investigation": 93,
+          "runtime_dependent": 239,
+          "not_affected": 216,
+          "unknown": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "source": "working-tree",
+      "counts": {
+        "tracked": 980,
+        "fixed": 222,
+        "vulnerable": 211,
+        "investigation": 92,
+        "runtime_dependent": 240,
+        "not_affected": 214,
+        "unknown": 1
+      },
+      "by_cve": {
+        "CVE-2026-109618": {
+          "fixed": 222,
+          "vulnerable": 211,
+          "investigation": 92,
+          "runtime_dependent": 240,
+          "not_affected": 214,
+          "unknown": 1
+        },
+        "CVE-2026-109619": {
+          "fixed": 222,
           "vulnerable": 209,
           "investigation": 93,
           "runtime_dependent": 239,
