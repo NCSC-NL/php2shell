@@ -3600,6 +3600,73 @@
       "security_statusNotes": "Invoice Ninja maintainers confirm patched PHP 8.5.12 in the Debian and Octane image rebuilds; the published 5.13.50 configurations corroborate that runtime on amd64 and arm64. Assessment is tied to the recorded image digests and the maintainer-confirmed Debian/Octane variants. The deprecated Alpine image, source installs and unreplaced deployments are outside this fixed scope. Image configurations were inspected; no image or PHP binary was executed.",
       "summary": "CVE-2026-109619 assessment: Fix in the specified vendor-confirmed scope",
       "comment": "Official sources reviewed 2026-11-04: https://github.com/invoiceninja/dockerfiles/issues/899#issuecomment-6324094741; https://github.com/invoiceninja/dockerfiles/pull/897#issuecomment-6321743591; https://github.com/invoiceninja/dockerfiles/releases/tag/5.13.50; https://hub.docker.com/v2/repositories/invoiceninja/invoiceninja-debian/tags/5.13.50; https://hub.docker.com/v2/repositories/invoiceninja/invoiceninja-octane/tags/5.13.50; https://www.php.net/archive/2026.php#2026-10-21-5.\nAction statement: Install the exact fixed package or pull and recreate the specified container, then verify the PHP runtime serving requests."
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "urn:php2shell:inventory:package:PHP-0979",
+      "creationInfo": "_:creationinfo",
+      "name": "EspoCRM official Docker images (PHP security rebuilds)",
+      "software_primaryPurpose": "application",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "other",
+          "identifier": "PHP-0979"
+        }
+      ],
+      "suppliedBy": "urn:php2shell:inventory:organization:espocrm-project:7e115f756914",
+      "summary": "Pull the rebuilt image and recreate containers. The vendor lists Docker Official Image 10.0.10 and espocrm/espocrm 10.0.10 and 9.3.10 as patched.",
+      "software_packageVersion": "Rebuilt espocrm:10.0.10; espocrm/espocrm:10.0.10 and :9.3.10, announced 2026-10-22",
+      "description": "Fixed distribution or hosted-service scope related to PHP-0239 (EspoCRM).",
+      "comment": "Inventory record: PHP-0979\nParent inventory record: PHP-0239\nEvidence reviewed: 2026-12-01\nCVE-2026-109618: Fix in the specified vendor-confirmed scope.\nCVE-2026-109619: Fix in the specified vendor-confirmed scope.\nScope: Only the explicitly announced rebuilt images. Older image versions, cached images and application-only installations are excluded. Mutable version tags alone do not prove that the rebuilt image is running.\nDeployment status: Vendor-reported release or rollout; not independently tested.",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        }
+      ]
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:php2shell:inventory:relationship:PHP-0979",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:package:PHP-0979",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0037"
+      ],
+      "relationshipType": "hasDependency",
+      "summary": "The vendor distributes or operates this scope with the cited patched PHP runtime.",
+      "comment": "Related product PHP-0239 retains its independently assessed unpatched runtime scope."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0979-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0979"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "Only the explicitly announced rebuilt images. Older image versions, cached images and application-only installations are excluded. Mutable version tags alone do not prove that the rebuilt image is running.",
+      "summary": "CVE-2026-109618 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619\nAction statement: Pull the rebuilt image and recreate containers. The vendor lists Docker Official Image 10.0.10 and espocrm/espocrm 10.0.10 and 9.3.10 as patched."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0979-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0979"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "Only the explicitly announced rebuilt images. Older image versions, cached images and application-only installations are excluded. Mutable version tags alone do not prove that the rebuilt image is running.",
+      "summary": "CVE-2026-109619 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619\nAction statement: Pull the rebuilt image and recreate containers. The vendor lists Docker Official Image 10.0.10 and espocrm/espocrm 10.0.10 and 9.3.10 as patched."
     }
   ]
 }

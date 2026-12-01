@@ -5403,6 +5403,215 @@
       "security_statusNotes": "Fix: X-Cart confirms it applied patched PHP builds to its hosted stores running PHP 7.4 or newer for both PHP2Shell CVEs.",
       "summary": "CVE-2026-109619 assessment: Fix",
       "comment": "Official public sources reviewed 2026-11-18. https://www.x-cart.com/php2shell-what-we-patched-and-what-you-need-to-do.html\nAction: Limited to vendor-hosted stores covered by the published patch confirmation. Self-hosted installations and pending legacy store/runtime upgrades are excluded; confirm an individual legacy store with X-Cart Support. Exact package builds are not published."
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "urn:php2shell:inventory:package:PHP-0980",
+      "creationInfo": "_:creationinfo",
+      "name": "EspoCRM SaaS hosted service (patched PHP rollout)",
+      "software_primaryPurpose": "application",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "other",
+          "identifier": "PHP-0980"
+        }
+      ],
+      "suppliedBy": "urn:php2shell:inventory:organization:espocrm-project:7e115f756914",
+      "summary": "EspoCRM product developer yuri confirms that the vendor SaaS platform was patched as soon as the PHP patch was released.",
+      "software_packageVersion": "Vendor-confirmed PHP patch rollout after the 2026-10-21 release",
+      "description": "Fixed distribution or hosted-service scope related to PHP-0239 (EspoCRM).",
+      "comment": "Inventory record: PHP-0980\nParent inventory record: PHP-0239\nEvidence reviewed: 2026-12-01\nCVE-2026-109618: Fix in the specified vendor-confirmed scope.\nCVE-2026-109619: Fix in the specified vendor-confirmed scope.\nScope: Vendor-operated EspoCRM SaaS only. Independently hosted installations and Docker images are separate scopes. The completed rollout is vendor-reported, not independently measured.\nDeployment status: Vendor-reported release or rollout; not independently tested.",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        }
+      ]
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:php2shell:inventory:relationship:PHP-0980",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:package:PHP-0980",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0037"
+      ],
+      "relationshipType": "hasDependency",
+      "summary": "The vendor distributes or operates this scope with the cited patched PHP runtime.",
+      "comment": "Related product PHP-0239 retains its independently assessed unpatched runtime scope."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0980-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0980"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "Vendor-operated EspoCRM SaaS only. Independently hosted installations and Docker images are separate scopes. The completed rollout is vendor-reported, not independently measured.",
+      "summary": "CVE-2026-109618 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619\nAction statement: EspoCRM product developer yuri confirms that the vendor SaaS platform was patched as soon as the PHP patch was released."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0980-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0980"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "Vendor-operated EspoCRM SaaS only. Independently hosted installations and Docker images are separate scopes. The completed rollout is vendor-reported, not independently measured.",
+      "summary": "CVE-2026-109619 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619\nAction statement: EspoCRM product developer yuri confirms that the vendor SaaS platform was patched as soon as the PHP patch was released."
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "urn:php2shell:inventory:package:PHP-0981",
+      "creationInfo": "_:creationinfo",
+      "name": "WoltLab Cloud hosted service (patched PHP rollout)",
+      "software_primaryPurpose": "application",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "other",
+          "identifier": "PHP-0981"
+        }
+      ],
+      "suppliedBy": "urn:php2shell:inventory:organization:woltlab-gmbh:7d742c201944",
+      "summary": "WoltLab confirms that its Cloud service received the PHP security updates immediately after release; no customer action is required for that hosted service.",
+      "software_packageVersion": "PHP security rollout completed; official confirmation 2026-10-23",
+      "description": "Fixed distribution or hosted-service scope related to PHP-0195 (WoltLab Suite).",
+      "comment": "Inventory record: PHP-0981\nParent inventory record: PHP-0195\nEvidence reviewed: 2026-12-01\nCVE-2026-109618: Fix in the specified vendor-confirmed scope.\nCVE-2026-109619: Fix in the specified vendor-confirmed scope.\nScope: WoltLab Cloud only. Self-hosted WoltLab Suite still requires its own compatible PHP update. The later upload-progress hardening recommendation is separate from the completed fixes for the two tracked CVEs.\nDeployment status: Vendor-reported release or rollout; not independently tested.",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        }
+      ]
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:php2shell:inventory:relationship:PHP-0981",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:package:PHP-0981",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0037"
+      ],
+      "relationshipType": "hasDependency",
+      "summary": "The vendor distributes or operates this scope with the cited patched PHP runtime.",
+      "comment": "Related product PHP-0195 retains its independently assessed unpatched runtime scope."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0981-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0981"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "WoltLab Cloud only. Self-hosted WoltLab Suite still requires its own compatible PHP update. The later upload-progress hardening recommendation is separate from the completed fixes for the two tracked CVEs.",
+      "summary": "CVE-2026-109618 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/\nAction statement: WoltLab confirms that its Cloud service received the PHP security updates immediately after release; no customer action is required for that hosted service."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0981-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0981"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "WoltLab Cloud only. Self-hosted WoltLab Suite still requires its own compatible PHP update. The later upload-progress hardening recommendation is separate from the completed fixes for the two tracked CVEs.",
+      "summary": "CVE-2026-109619 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/\nAction statement: WoltLab confirms that its Cloud service received the PHP security updates immediately after release; no customer action is required for that hosted service."
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "urn:php2shell:inventory:package:PHP-0982",
+      "creationInfo": "_:creationinfo",
+      "name": "XenForo Cloud hosted service (patched PHP rollout)",
+      "software_primaryPurpose": "application",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "other",
+          "identifier": "PHP-0982"
+        }
+      ],
+      "suppliedBy": "urn:php2shell:inventory:organization:xenforo-ltd:a7eacbf8f4db",
+      "summary": "XenForo confirms that all Cloud installations were patched and identifies PHP 8.3.36 as the fixed runtime. Self-hosted installations require their own PHP update.",
+      "software_packageVersion": "PHP 8.3.36 rollout confirmed 2026-10-21",
+      "description": "Fixed distribution or hosted-service scope related to PHP-0193 (XenForo).",
+      "comment": "Inventory record: PHP-0982\nParent inventory record: PHP-0193\nEvidence reviewed: 2026-12-01\nCVE-2026-109618: Fix in the specified vendor-confirmed scope.\nCVE-2026-109619: Fix in the specified vendor-confirmed scope.\nScope: XenForo Cloud on the vendor-confirmed patched runtime only. The official announcement links the upstream advisory identifying both CVEs. No self-hosted remediation or protection from other CVEs is inferred.\nDeployment status: Vendor-reported release or rollout; not independently tested.",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://www.php.net/archive/2026.php#2026-10-21-5"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        }
+      ]
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:php2shell:inventory:relationship:PHP-0982",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:package:PHP-0982",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0037"
+      ],
+      "relationshipType": "hasDependency",
+      "summary": "The vendor distributes or operates this scope with the cited patched PHP runtime.",
+      "comment": "Related product PHP-0193 retains its independently assessed unpatched runtime scope."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0982-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0982"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "XenForo Cloud on the vendor-confirmed patched runtime only. The official announcement links the upstream advisory identifying both CVEs. No self-hosted remediation or protection from other CVEs is inferred.",
+      "summary": "CVE-2026-109618 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/. Supporting upstream advisory: https://www.php.net/archive/2026.php#2026-10-21-5\nAction statement: XenForo confirms that all Cloud installations were patched and identifies PHP 8.3.36 as the fixed runtime. Self-hosted installations require their own PHP update."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0982-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0982"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "XenForo Cloud on the vendor-confirmed patched runtime only. The official announcement links the upstream advisory identifying both CVEs. No self-hosted remediation or protection from other CVEs is inferred.",
+      "summary": "CVE-2026-109619 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/. Supporting upstream advisory: https://www.php.net/archive/2026.php#2026-10-21-5\nAction statement: XenForo confirms that all Cloud installations were patched and identifies PHP 8.3.36 as the fixed runtime. Self-hosted installations require their own PHP update."
     }
   ]
 }

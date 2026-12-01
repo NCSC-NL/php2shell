@@ -1,7 +1,7 @@
 # php2shell vulnerabilities (CVE-2026-109618, CVE-2026-109619)
 
 Operational information: 28 October 2026 16:46 CET<br>
-Software list last status update: 18 November 2026 15:41 CET<br>
+Software list last status update: 1 December 2026 08:42 CET<br>
 ## TLP:CLEAR
 
 This repository contains operational information regarding the critical PHP vulnerabilities tracked by CERT-EU as CVE-2026-109618 and CVE-2026-109619.
@@ -11,7 +11,7 @@ PHP is a widely used open-source server-side scripting language, so these vulner
 ## Current status
 
 <!-- inventory-statistics:summary:start -->
-This repository tracks **976 products**, including **211 vulnerable** and **218 fixed**.
+This repository tracks **980 products**, including **211 vulnerable** and **222 fixed**.
 <!-- inventory-statistics:summary:end -->
 
 On 21 October 2026, PHP published fixed releases for CVE-2026-109618 and CVE-2026-109619: PHP 8.5.12, 8.4.27, 8.3.36 and 8.2.35. PHP states that both vulnerabilities can allow unauthenticated remote code execution and that all PHP installations serving web requests are at risk, including PHP-FPM, Apache with mod_php, php-cgi, FrankenPHP and LiteSpeed. PHP considers the risk highest for mod_php, where an unauthenticated request can trigger exploitation before application code runs.
@@ -54,11 +54,11 @@ The repository is being updated as the situation develops. Check back for update
 
 <!-- inventory-statistics:start -->
 
-Statistics as of **2026-11-18 (UTC)**, from the current SPDX inventory.
+Statistics as of **2026-12-01 (UTC)**, from the current SPDX inventory.
 
 | Products tracked | Fixed | Vulnerable | Under investigation | Runtime-dependent | Not affected | Unassessed / unknown |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 976 | 218 | 211 | 92 | 240 | 214 | 1 |
+| 980 | 222 | 211 | 92 | 240 | 214 | 1 |
 
 ![Product status on the last 3 inventory update days](software/statistics/inventory-statistics.png)
 
@@ -70,11 +70,11 @@ Statistics as of **2026-11-18 (UTC)**, from the current SPDX inventory.
 
 | Date and time | Supplier | Product | Version (see Status) | Status CVE-2026-109618 / CVE-2026-109619 | Links |
 |:------------------------|:---------|:--------|:--------------------:|:----------------------:|------:|
-|2026-11-18 15:41:28 +0100|Red Hat|Red Hat Enterprise Linux 9 php:8.4 module|php-8.4.27-1.module+el9.9.0+25112+f4f032cf (RHSA-2026:97880)|Fix|[source](<https://access.redhat.com/errata/RHSA-2026:97880>)|
-|2026-11-18 15:41:28 +0100|Trend Micro|Apex Central 2019 (English Windows release)|Critical Patch build 7351 (English Windows); PHP 8.2.35|Fix|[source 1](<https://files.trendmicro.com/documentation/readme/CP/apexcentral_win_en_criticalpatch_b7351_Readme.html>)<br>[source 2](<https://success.trendmicro.com/en-US/solution/KA-0025041>)<br>[source 3](<https://downloadcenter.trendmicro.com/index.php?prodid=1746&regs=nabu>)<br>[source 4](<https://success.trendmicro.com/en-US/solution/KA-0024802>)|
-|2026-11-18 15:41:28 +0100|Trend Micro|Apex One 2019 on-premises server (English Windows release)|SP1 Critical Patch build 20113 (English Windows)|Fix|[source 1](<https://success.trendmicro.com/en-US/solution/KA-0024778>)<br>[source 2](<https://success.trendmicro.com/en-US/solution/KA-0024802>)|
-|2026-11-18 15:41:28 +0100|X-Cart|X-Cart hosted stores (patched PHP 7.4+ scope)|Vendor-hosted stores on patched PHP 7.4 or newer, confirmed 2026-11-05|Fix|[source](<https://www.x-cart.com/php2shell-what-we-patched-and-what-you-need-to-do.html>)|
-|2026-11-18 15:41:28 +0100|Xerox|Xerox Worldwide Ticketing Tool|Vendor-remediated hosted service reported in XRX26-016 v7 (2026-11-13); build not published|Fix|[source 1](<https://securitydocs.business.xerox.com/wp-content/uploads/2026/11/Xerox-Security-Bulletin-XRX26-016-for-PHP2Shell-Vulnerabilities-CVE-2026-109618-and-CVE-2026-109619-v7.pdf>)<br>[source 2](<https://securitydocs.business.xerox.com/wp-content/uploads/2026/11/Xerox-Security-Bulletin-XRX26-016-for-PHP2Shell-Vulnerabilities-CVE-2026-109618-and-CVE-2026-109619-v6.pdf>)<br>[source 3](<https://securitydocs.business.xerox.com/wp-content/uploads/2026/10/Xerox-Security-Bulletin-XRX26-016-for-PHP2Shell-Vulnerabilities-CVE-2026-109618-and-CVE-2026-109619-v4.pdf>)|
+|2026-12-01 08:42:23 +0100|EspoCRM project|EspoCRM official Docker images (PHP security rebuilds)|Rebuilt espocrm:10.0.10; espocrm/espocrm:10.0.10 and :9.3.10, announced 2026-10-22|Fix|[source](<https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619>)|
+|2026-12-01 08:42:23 +0100|EspoCRM project|EspoCRM SaaS hosted service (patched PHP rollout)|Vendor-confirmed PHP patch rollout after the 2026-10-21 release|Fix|[source](<https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619>)|
+|2026-12-01 08:42:23 +0100|WoltLab GmbH|WoltLab Cloud hosted service (patched PHP rollout)|PHP security rollout completed; official confirmation 2026-10-23|Fix|[source](<https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/>)|
+|2026-12-01 08:42:23 +0100|XenForo Ltd|XenForo Cloud hosted service (patched PHP rollout)|PHP 8.3.36 rollout confirmed 2026-10-21|Fix|[source 1](<https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/>)<br>[source 2](<https://www.php.net/archive/2026.php#2026-10-21-5>)|
+|2026-11-19 22:15:28 +0100|Red Hat|Red Hat Enterprise Linux 9 php:8.4 module|php-8.4.27-1.module+el9.9.0+25112+f4f032cf (RHSA-2026:97880)|Fix|[source](<https://access.redhat.com/errata/RHSA-2026:97880>)|
 
 See the [full software status update history](software/changelog_software_list.md).
 
