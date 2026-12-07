@@ -5181,7 +5181,43 @@
         "urn:php2shell:inventory:package:PHP-0978",
         "urn:php2shell:inventory:relationship:PHP-0978",
         "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0978-official-20261118",
-        "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0978-official-20261118"
+        "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0978-official-20261118",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0133-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0133-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0193-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0193-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0195-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0195-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0239-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0239-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0249-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0249-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0266-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0266-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0280-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0280-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0281-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0281-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0022-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0022-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0023-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0023-official-20261201",
+        "urn:php2shell:inventory:package:PHP-0979",
+        "urn:php2shell:inventory:relationship:PHP-0979",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0979-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0979-official-20261201",
+        "urn:php2shell:inventory:package:PHP-0980",
+        "urn:php2shell:inventory:relationship:PHP-0980",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0980-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0980-official-20261201",
+        "urn:php2shell:inventory:package:PHP-0981",
+        "urn:php2shell:inventory:relationship:PHP-0981",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0981-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0981-official-20261201",
+        "urn:php2shell:inventory:package:PHP-0982",
+        "urn:php2shell:inventory:relationship:PHP-0982",
+        "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0982-official-20261201",
+        "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0982-official-20261201"
       ]
     },
     {
@@ -6104,9 +6140,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:zabbix:a67c5eade920",
-      "summary": "The 7.4 guide identifies the PHP frontend, its PHP version range and conditional authentication/database modules separately from native server/proxy/agent requirements.",
+      "summary": "Update the PHP runtime serving the Zabbix frontend to a patched release or a vendor-confirmed backport. The Zabbix application version alone does not establish remediation.",
       "description": "PHP web frontend",
-      "comment": "Inventory record: PHP-0022\nCategory: Monitoring and administration\nOriginal relationship: component\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: PHP web frontend\nPHP version scope: Versioned 7.4 requirements: PHP 8.0.0–8.5.x; 8.5 support added in 7.4.9. Exact released PHP/build/module combination remains unpinned.\nExtensions: Required frontend list: bcmath, mbstring, gd (PNG/JPEG/FreeType), libxml, xmlwriter, xmlreader, ctype, session. Database connector and authentication/script/translation/mail modules are conditional.\nLimitations: The frontend requirement does not establish PHP in every Zabbix server, proxy, agent or external script. Browser/client libraries and native compilation dependencies are separate. PHP presence does not establish an affected build, reachability or exploitation. Deployments, loaded modules and enabled features were not measured.\nPatch owner: Zabbix for frontend application releases; PHP package/provider and deploying operator for compatible runtime/modules\nDownstream surface: Privileged monitoring console\nRelease pin: Zabbix 7.4 version-scoped documentation, including 7.4.9 PHP-8.5 note; immutable frontend/PHP pins pending\nSource accessed: 2026-10-17\nAliases: Zabbix PHP frontend\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API input, imported content or PHP background jobs could cause denial of service, information disclosure or worker-level code execution. Monitoring data, application configuration and accessible integration credentials could then be read or changed. Further management actions require the configured rights and reachable services; native engines, agents, host privilege and tenant escape remain separate boundaries.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0022\nCategory: Monitoring and administration\nOriginal relationship: component\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: PHP web frontend\nPHP version scope: Versioned 7.4 requirements: PHP 8.0.0–8.5.x; 8.5 support added in 7.4.9. Exact released PHP/build/module combination remains unpinned.\nExtensions: Required frontend list: bcmath, mbstring, gd (PNG/JPEG/FreeType), libxml, xmlwriter, xmlreader, ctype, session. Database connector and authentication/script/translation/mail modules are conditional.\nLimitations: The frontend requirement does not establish PHP in every Zabbix server, proxy, agent or external script. Browser/client libraries and native compilation dependencies are separate. PHP presence does not establish an affected build, reachability or exploitation. Deployments, loaded modules and enabled features were not measured.\nPatch owner: Zabbix for frontend application releases; PHP package/provider and deploying operator for compatible runtime/modules\nDownstream surface: Privileged monitoring console\nRelease pin: Zabbix 7.4 version-scoped documentation, including 7.4.9 PHP-8.5 note; immutable frontend/PHP pins pending\nSource accessed: 2026-10-17\nAliases: Zabbix PHP frontend\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API input, imported content or PHP background jobs could cause denial of service, information disclosure or worker-level code execution. Monitoring data, application configuration and accessible integration credentials could then be read or changed. Further management actions require the configured rights and reachable services; native engines, agents, host privilege and tenant escape remain separate boundaries.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: Zabbix web frontend on an affected PHP runtime. The official requirements identify both CVEs and the patched PHP versions, including PHP-FPM and mod_php; no claim is made about independently deployed runtimes.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -6118,13 +6154,14 @@
         },
         {
           "type": "ExternalRef",
-          "externalRefType": "other",
+          "externalRefType": "securityAdvisory",
           "locator": [
             "https://www.zabbix.com/documentation/7.4/en/manual/installation/requirements"
           ],
-          "comment": "Official project/vendor documentation, repository manifest or publisher package metadata - Frontend PHP 8.0–8.5 range, module table and separately described native components."
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -6140,9 +6177,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:librenms-project:af4c5fb4fb65",
-      "summary": "The root manifest requires PHP and runtime modules; the guide separately configures PHP-FPM/CLI and Python/native helper packages.",
+      "summary": "The LibreNMS maintainer says the application code is not affected and no LibreNMS update is needed, but PHP must be patched. This entry remains Vulnerable only for deployments using affected PHP.",
       "description": "PHP-FPM web environment and PHP CLI dependencies/jobs; Python/native collection and helper processes are distinct",
-      "comment": "Inventory record: PHP-0023\nCategory: Monitoring and administration\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: PHP-FPM web environment and PHP CLI dependencies/jobs; Python/native collection and helper processes are distinct\nPHP version scope: Inspected master root require.php ^8.2; installation examples now provision PHP 8.5 and include an older 8.4 restart example. OS setup choice is not a universal minimum.\nExtensions: Root required: curl, gd, json, mbstring, pcre, pdo, session, simplexml, sockets, xml, zlib. Suggested modules include gmp, ldap, memcached, mysqlnd and posix; installed environment may add requirements.\nLimitations: Laravel ^12.10 and other resolved packages may impose additional bounds; the root is not the full compatible graph. Installer nmap/SNMP/system commands were only read, never installed or run. PHP presence does not establish an affected build, reachability or exploitation. Deployments, loaded modules and enabled features were not measured.\nPatch owner: LibreNMS/component maintainers for application code; provider/operator for PHP/modules and separate poller/helper dependencies\nDownstream surface: Monitoring web UI and polling jobs\nRelease pin: Moving master composer manifest and installation guide; immutable application/lock/image pin pending\nSource accessed: 2026-10-17\nAliases: librenms/librenms\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API input, imported content or PHP background jobs could cause denial of service, information disclosure or worker-level code execution. Monitoring data, application configuration and accessible integration credentials could then be read or changed. Further management actions require the configured rights and reachable services; native engines, agents, host privilege and tenant escape remain separate boundaries.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0023\nCategory: Monitoring and administration\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: PHP-FPM web environment and PHP CLI dependencies/jobs; Python/native collection and helper processes are distinct\nPHP version scope: Inspected master root require.php ^8.2; installation examples now provision PHP 8.5 and include an older 8.4 restart example. OS setup choice is not a universal minimum.\nExtensions: Root required: curl, gd, json, mbstring, pcre, pdo, session, simplexml, sockets, xml, zlib. Suggested modules include gmp, ldap, memcached, mysqlnd and posix; installed environment may add requirements.\nLimitations: Laravel ^12.10 and other resolved packages may impose additional bounds; the root is not the full compatible graph. Installer nmap/SNMP/system commands were only read, never installed or run. PHP presence does not establish an affected build, reachability or exploitation. Deployments, loaded modules and enabled features were not measured.\nPatch owner: LibreNMS/component maintainers for application code; provider/operator for PHP/modules and separate poller/helper dependencies\nDownstream surface: Monitoring web UI and polling jobs\nRelease pin: Moving master composer manifest and installation guide; immutable application/lock/image pin pending\nSource accessed: 2026-10-17\nAliases: librenms/librenms\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API input, imported content or PHP background jobs could cause denial of service, information disclosure or worker-level code execution. Monitoring data, application configuration and accessible integration credentials could then be read or changed. Further management actions require the configured rights and reachable services; native engines, agents, host privilege and tenant escape remain separate boundaries.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: LibreNMS served by an unpatched PHP runtime. The maintainer's application-code exclusion is not an exclusion for the underlying PHP deployment, and is not recorded as a blanket Not vuln status.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -6159,8 +6196,17 @@
             "https://github.com/librenms/librenms/blob/master/composer.json"
           ],
           "comment": "Official project/vendor documentation, repository manifest or publisher package metadata - Root PHP ^8.2 and direct runtime modules are distinct from suggested extensions/development tools."
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://community.librenms.org/t/is-librenms-affected-by-vulnerable-to-cve-2026-109618-and-cve-2026-109619/29514/3"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -10208,9 +10254,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:expressionengine-project:ff863db69502",
-      "summary": "The official 7.x requirements identify a PHP/MySQL CMS, required PHP modules and optional PHP-FPM integration.",
+      "summary": "Update PHP through the hosting provider; updating ExpressionEngine alone does not apply either PHP fix. Check ExpressionEngine and add-on compatibility before changing PHP branches.",
       "description": "Server-side PHP web runtime; SAPI depends on deployment",
-      "comment": "Inventory record: PHP-0133\nCategory: CMS and publishing\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; SAPI depends on deployment\nPHP version scope: 7.x requirements text confirms PHP 8.3 and mentions a PHP 7.2.5+ fallback; full per-release compatibility matrix not reliably extracted\nExtensions: Required: gd, fileinfo, iconv. optional/recommended: intl. Conditional: PHP-FPM. List is partial or inherited; see scope limits\nLimitations: The support matrix uses visual/image indicators that were not reliably available as text. Do not infer all PHP 8.4/8.5 compatibility from the column labels or treat historical recommendations as current deployment evidence. PHP presence does not establish a vulnerable build or a reachable affected path.\nPatch owner: PHP binary/image/distribution publisher and operator for runtime fixes; application maintainer/operator for application code\nDownstream surface: Content, admin/API requests and enabled media/document processing\nRelease pin: Version-scoped official documentation; immutable source/artifact pin pending\nSource accessed: 2026-10-16\nAliases: EE, ExpressionEngine 7\nConditional downstream consequence: If untrusted requests or media reach a matching PHP core/extension flaw, the PHP worker could suffer DoS or disclosure. Proven code execution could affect CMS content and its database/API credentials within that account. Root privileges, tenant escape and lateral movement require separate evidence.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0133\nCategory: CMS and publishing\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; SAPI depends on deployment\nPHP version scope: 7.x requirements text confirms PHP 8.3 and mentions a PHP 7.2.5+ fallback; full per-release compatibility matrix not reliably extracted\nExtensions: Required: gd, fileinfo, iconv. optional/recommended: intl. Conditional: PHP-FPM. List is partial or inherited; see scope limits\nLimitations: The support matrix uses visual/image indicators that were not reliably available as text. Do not infer all PHP 8.4/8.5 compatibility from the column labels or treat historical recommendations as current deployment evidence. PHP presence does not establish a vulnerable build or a reachable affected path.\nPatch owner: PHP binary/image/distribution publisher and operator for runtime fixes; application maintainer/operator for application code\nDownstream surface: Content, admin/API requests and enabled media/document processing\nRelease pin: Version-scoped official documentation; immutable source/artifact pin pending\nSource accessed: 2026-10-16\nAliases: EE, ExpressionEngine 7\nConditional downstream consequence: If untrusted requests or media reach a matching PHP core/extension flaw, the PHP worker could suffer DoS or disclosure. Proven code execution could affect CMS content and its database/API credentials within that account. Root privileges, tenant escape and lateral movement require separate evidence.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: ExpressionEngine sites served by unpatched PHP, including sites on the latest application release. The vendor identifies both CVEs and minimum patched PHP releases; it does not claim that every deployed site has been patched.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -10219,8 +10265,17 @@
             "https://docs.expressionengine.com/latest/installation/requirements.html"
           ],
           "comment": "ExpressionEngine official requirements / implementation documentation"
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://expressionengine.com/blog/php-security-alert-what-expressionengine-site-owners-need-to-know"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -12076,9 +12131,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:xenforo-ltd:a7eacbf8f4db",
-      "summary": "Vendor documentation identifies PHP web-server requirements, GD JPEG support and a PHP CLI command interface.",
+      "summary": "Self-hosted XenForo requires a patched PHP runtime. The completed XenForo Cloud rollout is assessed separately in PHP-0982; temporary mitigations are not complete protection.",
       "description": "PHP web runtime and PHP CLI cmd.php; exact web SAPI deployment-dependent",
-      "comment": "Inventory record: PHP-0193\nCategory: Education and knowledge\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: PHP web runtime and PHP CLI cmd.php; exact web SAPI deployment-dependent\nPHP version scope: Official developer documentation lists PHP >=7.2 with PHP 8.4 recommended; exact XenForo product release/edition not labelled in the inspected requirements.\nExtensions: Required in stated documentation/manifest: mysqli, gd, pcre, curl, spl, simplexml, dom, json, iconv, ctype\nLimitations: The generic developer page is not an exact licensed release manifest. Cloud-hosted PHP build/version and optional add-on requirements remain unknown; PHP 8.4 is a recommendation, not an observed runtime. PHP presence does not establish an affected build, reachable flaw or exploitation. Deployments and enabled features were not measured.\nPatch owner: PHP package/image/hosting provider and operator for the runtime; application/component maintainer and deploying institution/operator for application updates\nDownstream surface: Forum posts, attachments, user records, add-ons and administration\nRelease pin: Version-scoped/moving official documentation; immutable release pin pending\nSource accessed: 2026-10-17\nAliases: XenForo self-hosted forum\nConditional downstream consequence: If a matching PHP flaw is reachable through forum requests, attachments or import operations, consequences could include denial of service, disclosure or worker-level code execution. Access to messages, account data, moderation functions or credentials depends on actual permissions. This is not a confirmed product vulnerability or tenant escape.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0193\nCategory: Education and knowledge\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: PHP web runtime and PHP CLI cmd.php; exact web SAPI deployment-dependent\nPHP version scope: Official developer documentation lists PHP >=7.2 with PHP 8.4 recommended; exact XenForo product release/edition not labelled in the inspected requirements.\nExtensions: Required in stated documentation/manifest: mysqli, gd, pcre, curl, spl, simplexml, dom, json, iconv, ctype\nLimitations: The generic developer page is not an exact licensed release manifest. The patched Cloud service is assessed separately in PHP-0982; optional add-on requirements remain outside this assessment. PHP presence does not establish an affected build, reachable flaw or exploitation. Deployments and enabled features were not measured.\nPatch owner: PHP package/image/hosting provider and operator for the runtime; application/component maintainer and deploying institution/operator for application updates\nDownstream surface: Forum posts, attachments, user records, add-ons and administration\nRelease pin: Version-scoped/moving official documentation; immutable release pin pending\nSource accessed: 2026-10-17\nAliases: XenForo self-hosted forum\nConditional downstream consequence: If a matching PHP flaw is reachable through forum requests, attachments or import operations, consequences could include denial of service, disclosure or worker-level code execution. Access to messages, account data, moderation functions or credentials depends on actual permissions. No tenant escape or deployed-system compromise is asserted.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: XenForo installations using unpatched PHP. The official announcement links the PHP advisory for both CVEs and confirms that Cloud installations received PHP 8.3.36. The hosted fix does not apply to independently hosted installations.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -12087,8 +12142,25 @@
             "https://docs.xenforo.com/devs"
           ],
           "comment": "Official XenForo PHP requirements / implementation evidence"
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://www.php.net/archive/2026.php#2026-10-21-5"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -12132,9 +12204,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:woltlab-gmbh:7d742c201944",
-      "summary": "Official requirements separate the PHP-capable server and extensions from ordinary browser clients; a companion matrix binds PHP ranges to Suite releases.",
+      "summary": "Update the PHP runtime serving self-hosted WoltLab Suite; application or plugin updates do not apply the PHP fixes. The completed WoltLab Cloud rollout is assessed separately in PHP-0981.",
       "description": "Server-side PHP web runtime; exact SAPI deployment-dependent; CLI only where separately documented",
-      "comment": "Inventory record: PHP-0195\nCategory: Education and knowledge\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; exact SAPI deployment-dependent; CLI only where separately documented\nPHP version scope: 6.2 compatibility matrix: PHP 8.1.2–8.4.x (64-bit). 6.1/6.0: 8.1.2–8.3.x; 5.5: 7.4.21–8.1.x. Requirements page itself is moving.\nExtensions: Required in stated documentation/manifest: ctype, dom, exif, fileinfo, gmp, intl, libxml, mbstring, openssl, pdo, pdo_mysql, zlib. Conditional: gd OR imagick, with WebP support\nLimitations: One suite-family record covers its shared runtime; separately named apps do not imply distinct deployments. Exact released package modules and commercial apps remain unpinned. PHP presence does not establish an affected build, reachable flaw or exploitation. Deployments and enabled features were not measured.\nPatch owner: PHP package/image/hosting provider and operator for the runtime; application/component maintainer and deploying institution/operator for application updates\nDownstream surface: Forum/community content, files, shared suite core and administration\nRelease pin: Version-scoped/moving official documentation; immutable release pin pending\nSource accessed: 2026-10-17\nAliases: WoltLab Suite Core, WoltLab Suite Forum, WoltLab Burning Board lineage\nConditional downstream consequence: If a matching PHP flaw is reachable through forum requests, attachments or import operations, consequences could include denial of service, disclosure or worker-level code execution. Access to messages, account data, moderation functions or credentials depends on actual permissions. This is not a confirmed product vulnerability or tenant escape.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0195\nCategory: Education and knowledge\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; exact SAPI deployment-dependent; CLI only where separately documented\nPHP version scope: 6.2 compatibility matrix: PHP 8.1.2–8.4.x (64-bit). 6.1/6.0: 8.1.2–8.3.x; 5.5: 7.4.21–8.1.x. Requirements page itself is moving.\nExtensions: Required in stated documentation/manifest: ctype, dom, exif, fileinfo, gmp, intl, libxml, mbstring, openssl, pdo, pdo_mysql, zlib. Conditional: gd OR imagick, with WebP support\nLimitations: One suite-family record covers its shared runtime; separately named apps do not imply distinct deployments. Exact released package modules and commercial apps remain unpinned. PHP presence does not establish an affected build, reachable flaw or exploitation. Deployments and enabled features were not measured.\nPatch owner: PHP package/image/hosting provider and operator for the runtime; application/component maintainer and deploying institution/operator for application updates\nDownstream surface: Forum/community content, files, shared suite core and administration\nRelease pin: Version-scoped/moving official documentation; immutable release pin pending\nSource accessed: 2026-10-17\nAliases: WoltLab Suite Core, WoltLab Suite Forum, WoltLab Burning Board lineage\nConditional downstream consequence: If a matching PHP flaw is reachable through forum requests, attachments or import operations, consequences could include denial of service, disclosure or worker-level code execution. Access to messages, account data, moderation functions or credentials depends on actual permissions. No tenant escape or deployed-system compromise is asserted.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: Self-hosted WoltLab Suite on unpatched PHP. The official post names both CVEs and distinguishes the already patched Cloud service from customer-managed runtimes.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -12151,8 +12223,17 @@
             "https://manual.woltlab.com/en/php-compatibility/"
           ],
           "comment": "Official project/vendor documentation, source manifest or publisher-supplied registry metadata - Vendor matrix gives distinct supported PHP ranges for Suite 6.2, 6.1, 6.0 and older branches."
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -13649,9 +13730,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:espocrm-project:7e115f756914",
-      "summary": "The project explicitly requires PHP and distinguishes mandatory extensions, database alternatives and optional feature modules.",
+      "summary": "Update the PHP runtime serving independently hosted EspoCRM. The confirmed rebuilt Docker images are PHP-0979 and the patched vendor SaaS service is PHP-0980.",
       "description": "Server-side PHP web runtime; exact SAPI deployment-dependent; CLI only where separately evidenced",
-      "comment": "Inventory record: PHP-0239\nCategory: Business applications\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; exact SAPI deployment-dependent; CLI only where separately evidenced\nPHP version scope: Moving server-configuration guide lists PHP 8.3–8.5; no immutable application release identified.\nExtensions: Required in stated source scope: gd (with FreeType), openssl, zip, mbstring, iconv, curl, xml, xmlwriter, exif, bcmath. Conditional/ambiguous: pdo_mysql OR pdo_pgsql, matching the selected database; zmq for WebSocket features; pcntl for parallel jobs/daemon on Unix; posix for Unix-related features; ldap for LDAP authentication; ev for high-connection WebSocket use\nLimitations: Feature-specific modules are not universally loaded. The moving guide is not an installed build measurement or a claim about separate mobile/browser clients. PHP presence does not establish an affected build, reachability or exploitation. Deployments and enabled features were not measured.\nPatch owner: PHP package/image/hosting provider and operator for runtime updates; application/component maintainer and deploying operator for application changes\nDownstream surface: CRM records, attachments, automation, authentication and optional WebSocket service\nRelease pin: Version-scoped/moving official documentation or source branch; immutable application pin pending\nSource accessed: 2026-10-17\nAliases: EspoCRM self-hosted server\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through requests, imports, uploads or document processing could cause denial of service, disclosure or code execution within the PHP worker. Customer, personnel, financial or inventory data and configured credentials could be read or altered within that worker’s permissions. Host privilege, tenant escape and lateral movement require additional conditions.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0239\nCategory: Business applications\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; exact SAPI deployment-dependent; CLI only where separately evidenced\nPHP version scope: Moving server-configuration guide lists PHP 8.3–8.5; no immutable application release identified.\nExtensions: Required in stated source scope: gd (with FreeType), openssl, zip, mbstring, iconv, curl, xml, xmlwriter, exif, bcmath. Conditional/ambiguous: pdo_mysql OR pdo_pgsql, matching the selected database; zmq for WebSocket features; pcntl for parallel jobs/daemon on Unix; posix for Unix-related features; ldap for LDAP authentication; ev for high-connection WebSocket use\nLimitations: Feature-specific modules are not universally loaded. The moving guide is not an installed build measurement or a claim about separate mobile/browser clients. PHP presence does not establish an affected build, reachability or exploitation. Deployments and enabled features were not measured.\nPatch owner: PHP package/image/hosting provider and operator for runtime updates; application/component maintainer and deploying operator for application changes\nDownstream surface: CRM records, attachments, automation, authentication and optional WebSocket service\nRelease pin: Version-scoped/moving official documentation or source branch; immutable application pin pending\nSource accessed: 2026-10-17\nAliases: EspoCRM self-hosted server\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through requests, imports, uploads or document processing could cause denial of service, disclosure or code execution within the PHP worker. Customer, personnel, financial or inventory data and configured credentials could be read or altered within that worker’s permissions. Host privilege, tenant escape and lateral movement require additional conditions.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: EspoCRM on unpatched PHP. Product developer yuri advises shutting down or mitigating until PHP is updated. The vendor confirms separate Docker rebuilds and a completed SaaS rollout; an application-only upgrade does not establish a PHP fix.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -13660,8 +13741,17 @@
             "https://docs.espocrm.com/administration/server-configuration/"
           ],
           "comment": "Official EspoCRM PHP relationship / requirements evidence"
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -14001,9 +14091,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:ladybird-web-solution-faveo:df03e426b714",
-      "summary": "Edition-labelled vendor installation instructions explicitly provision PHP for the Community helpdesk.",
+      "summary": "Apply PHP security updates compatible with the installed Faveo release and verify the web-serving runtime. Updating Faveo application code alone does not fix either PHP vulnerability.",
       "description": "Apache PHP module plus FPM/CLI packages in the example; actual selected handler unresolved",
-      "comment": "Inventory record: PHP-0249\nCategory: Business applications\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: Apache PHP module plus FPM/CLI packages in the example; actual selected handler unresolved\nPHP version scope: Official Community Ubuntu/Apache installation example installs PHP 8.1, mod_php, FPM and CLI packages. It is an environment example, not a complete current compatibility matrix.\nExtensions: Full required extension set unknown. Conditional/ambiguous: Community example includes mysql, soap, gd, opcache, mbstring, zip, bcmath, intl, xml, curl, imap, ldap, gmp and redis packages; mandatory vs optional not established by those commands\nLimitations: The generic requirements page instead lists PHP 8.4.x and ionCube without an edition label. Those commercial/encoded requirements are not silently applied to Community. No installer or package was executed. PHP presence does not establish an affected build, reachability or exploitation. Deployments and enabled features were not measured.\nPatch owner: PHP package/image/hosting provider and operator for runtime updates; application/component maintainer and deploying operator for application changes\nDownstream surface: Community helpdesk, ticket mail, attachments and background processing\nRelease pin: Version-scoped/moving official documentation or source branch; immutable application pin pending\nSource accessed: 2026-10-17\nAliases: Faveo Community, Faveo CE\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API requests, mail parsing or attachments could cause denial of service, disclosure or worker-level code execution. Ticket contents, attachments, mailbox credentials, directory integrations and service-management records could then be affected according to configured permissions. Agent/endpoint compromise, host privilege and tenant escape are separate conditions.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0249\nCategory: Business applications\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: Apache PHP module plus FPM/CLI packages in the example; actual selected handler unresolved\nPHP version scope: Official Community Ubuntu/Apache installation example installs PHP 8.1, mod_php, FPM and CLI packages. It is an environment example, not a complete current compatibility matrix.\nExtensions: Full required extension set unknown. Conditional/ambiguous: Community example includes mysql, soap, gd, opcache, mbstring, zip, bcmath, intl, xml, curl, imap, ldap, gmp and redis packages; mandatory vs optional not established by those commands\nLimitations: The generic requirements page instead lists PHP 8.4.x and ionCube without an edition label. Those commercial/encoded requirements are not silently applied to Community. No installer or package was executed. PHP presence does not establish an affected build, reachability or exploitation. Deployments and enabled features were not measured.\nPatch owner: PHP package/image/hosting provider and operator for runtime updates; application/component maintainer and deploying operator for application changes\nDownstream surface: Community helpdesk, ticket mail, attachments and background processing\nRelease pin: Version-scoped/moving official documentation or source branch; immutable application pin pending\nSource accessed: 2026-10-17\nAliases: Faveo Community, Faveo CE\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API requests, mail parsing or attachments could cause denial of service, disclosure or worker-level code execution. Ticket contents, attachments, mailbox credentials, directory integrations and service-management records could then be affected according to configured permissions. Agent/endpoint compromise, host privilege and tenant escape are separate conditions.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: Faveo Helpdesk deployments, including Community Edition, using an affected PHP runtime. The vendor names both CVEs and directs all Faveo users to update PHP; no fixed Community application version or completed hosted rollout is established by this notice.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -14020,8 +14110,17 @@
             "https://docs.faveohelpdesk.com/docs/system-requirement/requirement/"
           ],
           "comment": "Official project/vendor documentation, source manifest or publisher package metadata - Generic vendor requirements use a newer PHP/ionCube environment but do not identify a Community edition boundary."
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://www.faveohelpdesk.com/php-security-vulnerability-faveo-user-advisory/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -14670,9 +14769,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:whmcs-ltd.:5a62830fc636",
-      "summary": "The vendor’s 9.0 and 8.13 matrices bind PHP and encoded-code loader versions to specific application branches.",
+      "summary": "Install the PHP security updates on the server hosting WHMCS, or have the hosting provider do so. The vendor's Cloud patching statement does not establish remediation of this self-hosted entry.",
       "description": "PHP in supported Linux/Apache LAMP environment and PHP CLI system cron; versions must match",
-      "comment": "Inventory record: PHP-0266\nCategory: Business applications\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: PHP in supported Linux/Apache LAMP environment and PHP CLI system cron; versions must match\nPHP version scope: Versioned docs: 9.0 PHP 8.2/8.3 with ionCube >=13.0.2/14.4.0 respectively. 8.13 lists 7.2/7.3/7.4/8.1/8.2/8.3 with loader minima 10.2.0/10.3.1/10.4.3/12.0.1/13.0.2/14.4.0.\nExtensions: Required in stated source scope: curl (>=7.36 with SSL), gd, imap, ionCube Loader, json, pdo, pdo_mysql (mysqlnd), reflection, xml. Conditional/ambiguous: Vendor also requires default-compiled modules, mentioning mysqlnd, libxml, dom and fileinfo; no distro defaults inferred\nLimitations: One overlapping product-family record covers two branch scopes, not two installations. 9.1 beta was not adopted as stable. The vendor’s default-module wording is not a distribution build inventory, and cloud features have separate boundaries. PHP presence does not establish an affected build, reachability or exploitation. Deployments and enabled features were not measured.\nPatch owner: WHMCS for application/encoded releases; ionCube for loader releases; PHP package/hosting provider and operator for installing the compatible runtime/loader/application combination\nDownstream surface: Billing/client records, payment modules, hosting provisioning and privileged integration credentials\nRelease pin: Version-scoped/moving official documentation or source branch; immutable application pin pending\nSource accessed: 2026-10-17\nAliases: WHMCS 9.0, WHMCS 8.13\nConditional downstream consequence: A matching reachable flaw in PHP, a loaded extension or the relevant encoded-code loader could cause denial of service, disclosure, integrity loss or worker-level code execution. Billing records and configured payment/provisioning credentials could then be affected within actual permissions. Further management-plane actions require valid integration credentials/rights and reachable services; presence alone proves none of these outcomes.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0266\nCategory: Business applications\nOriginal relationship: requires\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: PHP in supported Linux/Apache LAMP environment and PHP CLI system cron; versions must match\nPHP version scope: Versioned docs: 9.0 PHP 8.2/8.3 with ionCube >=13.0.2/14.4.0 respectively. 8.13 lists 7.2/7.3/7.4/8.1/8.2/8.3 with loader minima 10.2.0/10.3.1/10.4.3/12.0.1/13.0.2/14.4.0.\nExtensions: Required in stated source scope: curl (>=7.36 with SSL), gd, imap, ionCube Loader, json, pdo, pdo_mysql (mysqlnd), reflection, xml. Conditional/ambiguous: Vendor also requires default-compiled modules, mentioning mysqlnd, libxml, dom and fileinfo; no distro defaults inferred\nLimitations: One overlapping product-family record covers two branch scopes, not two installations. 9.1 beta was not adopted as stable. The vendor’s default-module wording is not a distribution build inventory, and cloud features have separate boundaries. PHP presence does not establish an affected build, reachability or exploitation. Deployments and enabled features were not measured.\nPatch owner: WHMCS for application/encoded releases; ionCube for loader releases; PHP package/hosting provider and operator for installing the compatible runtime/loader/application combination\nDownstream surface: Billing/client records, payment modules, hosting provisioning and privileged integration credentials\nRelease pin: Version-scoped/moving official documentation or source branch; immutable application pin pending\nSource accessed: 2026-10-17\nAliases: WHMCS 9.0, WHMCS 8.13\nConditional downstream consequence: A matching reachable flaw in PHP, a loaded extension or the relevant encoded-code loader could cause denial of service, disclosure, integrity loss or worker-level code execution. Billing records and configured payment/provisioning credentials could then be affected within actual permissions. Further management-plane actions require valid integration credentials/rights and reachable services; presence alone proves none of these outcomes.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: Self-hosted WHMCS using unpatched PHP. The vendor explicitly identifies both CVEs as PHP runtime issues, publishes fixed PHP branches and distinguishes customer-managed servers from WHMCS Cloud.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -14689,8 +14788,17 @@
             "https://docs.whmcs.com/8-13/installation-guide/system-requirements/"
           ],
           "comment": "Official project/vendor documentation, source manifest or publisher package metadata - 8.13 has a distinct PHP/ionCube matrix; PHP 8.0 is not in its stated list."
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://blog.whmcs.com/133799/php-cve-2026-109618-and-cve-2026-109619-our-response-and-what-whmcs-customers-need-to-do"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -15135,9 +15243,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:nagios-enterprises:a84a076f21da",
-      "summary": "The official development guide identifies PHP scripts and callback functions loaded by the XI configuration-wizard interface.",
+      "summary": "Apply the Linux vendor's PHP security updates and verify that both CVE fixes are installed. Nagios advises migrating to a newer OS instead of changing PHP 7.x to 8.x in place.",
       "description": "Server-side PHP web runtime; exact SAPI and any separate CLI phase deployment-dependent/unpinned",
-      "comment": "Inventory record: PHP-0280\nCategory: Monitoring and administration\nOriginal relationship: component\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; exact SAPI and any separate CLI phase deployment-dependent/unpinned\nPHP version scope: Vendor guide explicitly titled for XI 2024 and 2026 documents PHP wizard scripts loaded under the XI web application. Exact PHP version/build and required extensions unknown.\nExtensions: Full required extension set unknown\nLimitations: The example establishes a real server extension mechanism, not that a particular custom wizard is installed. It does not establish PHP in Nagios Core, native checks, agents or every XI subsystem. No example code was run. PHP presence does not establish an affected build, reachability or exploitation. Deployments, loaded modules and enabled features were not measured.\nPatch owner: Application/module maintainer for product code; PHP package/image/hosting provider and deploying operator for compatible runtime/module updates\nDownstream surface: XI web configuration wizards, monitoring configuration and accessible management credentials\nRelease pin: Version-scoped/moving official documentation or source branch; immutable release pin pending\nSource accessed: 2026-10-17\nAliases: Nagios XI PHP wizards, Nagios XI 2024/2026 configuration wizards\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API input, imported content or PHP background jobs could cause denial of service, information disclosure or worker-level code execution. Monitoring data, application configuration and accessible integration credentials could then be read or changed. Further management actions require the configured rights and reachable services; native engines, agents, host privilege and tenant escape remain separate boundaries.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0280\nCategory: Monitoring and administration\nOriginal relationship: component\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; exact SAPI and any separate CLI phase deployment-dependent/unpinned\nPHP version scope: Vendor guide explicitly titled for XI 2024 and 2026 documents PHP wizard scripts loaded under the XI web application. Exact PHP version/build and required extensions unknown.\nExtensions: Full required extension set unknown\nLimitations: The example establishes a real server extension mechanism, not that a particular custom wizard is installed. It does not establish PHP in Nagios Core, native checks, agents or every XI subsystem. No example code was run. PHP presence does not establish an affected build, reachability or exploitation. Deployments, loaded modules and enabled features were not measured.\nPatch owner: Application/module maintainer for product code; PHP package/image/hosting provider and deploying operator for compatible runtime/module updates\nDownstream surface: XI web configuration wizards, monitoring configuration and accessible management credentials\nRelease pin: Version-scoped/moving official documentation or source branch; immutable release pin pending\nSource accessed: 2026-10-17\nAliases: Nagios XI PHP wizards, Nagios XI 2024/2026 configuration wizards\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API input, imported content or PHP background jobs could cause denial of service, information disclosure or worker-level code execution. Monitoring data, application configuration and accessible integration credentials could then be read or changed. Further management actions require the configured rights and reachable services; native engines, agents, host privilege and tenant escape remain separate boundaries.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: The Nagios XI web subsystem on unpatched operating-system PHP. Nagios names XI and both CVEs in its upgrade guidance, updated 19 November; an application or configuration-wizard update alone is not the runtime fix.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -15146,8 +15254,17 @@
             "https://assets.nagios.com/downloads/nagiosxi/docs/Writing-Custom-Wizards-2024.pdf"
           ],
           "comment": "Official Nagios XI web configuration-wizard subsystem PHP relationship / requirements evidence"
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://library.nagios.com/documentation/nagios-php-upgrade-what-to-know/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -15163,9 +15280,9 @@
         }
       ],
       "suppliedBy": "urn:php2shell:inventory:organization:nagios-enterprises:a84a076f21da",
-      "summary": "The vendor explains how PHP component files are included during Fusion application instantiation and register web-page callbacks.",
+      "summary": "Apply the Linux vendor's PHP security updates and verify that both CVE fixes are installed. Nagios advises migrating to a newer OS instead of changing PHP 7.x to 8.x in place.",
       "description": "Server-side PHP web runtime; exact SAPI and any separate CLI phase deployment-dependent/unpinned",
-      "comment": "Inventory record: PHP-0281\nCategory: Monitoring and administration\nOriginal relationship: component\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Confirmed relationship\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; exact SAPI and any separate CLI phase deployment-dependent/unpinned\nPHP version scope: Official Fusion developer guide documents runtime inclusion of component-name.inc.php files and registration callbacks. Exact current Fusion/PHP release and module set unpinned.\nExtensions: Full required extension set unknown\nLimitations: This confirms the PHP web component mechanism, not installation of the demonstration component or PHP in every remote monitored server. No component was created, loaded or executed. PHP presence does not establish an affected build, reachability or exploitation. Deployments, loaded modules and enabled features were not measured.\nPatch owner: Application/module maintainer for product code; PHP package/image/hosting provider and deploying operator for compatible runtime/module updates\nDownstream surface: Fusion management pages, remote-monitoring integration configuration and PHP callbacks\nRelease pin: Version-scoped/moving official documentation or source branch; immutable release pin pending\nSource accessed: 2026-10-17\nAliases: Nagios Fusion PHP components\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API input, imported content or PHP background jobs could cause denial of service, information disclosure or worker-level code execution. Monitoring data, application configuration and accessible integration credentials could then be read or changed. Further management actions require the configured rights and reachable services; native engines, agents, host privilege and tenant escape remain separate boundaries.\nVulnerability status: Preliminary CVE-REVIEW-20261021-01: PHP relationship confirmed; CVE match unknown. No affected deployment established.\nCVE-2026-109618: PHP relationship confirmed; CVE match unknown\nCVE-2026-109619: PHP relationship confirmed; CVE match unknown\nCVE assessment limit: Pre-release public-source review. Affected/fixed builds, SAPI/features and exploit prerequisites are not established. Installed version, backport, configuration and reachable path need separate evidence.",
+      "comment": "Inventory record: PHP-0281\nCategory: Monitoring and administration\nOriginal relationship: component\nRelationship direction: depends_on_php\nParent component: PHP-0037\nEvidence status: Official public vendor/upstream CVE assessment\nDeployment status: Not measured\nPHP surface: Server-side PHP web runtime; exact SAPI and any separate CLI phase deployment-dependent/unpinned\nPHP version scope: Official Fusion developer guide documents runtime inclusion of component-name.inc.php files and registration callbacks. Exact current Fusion/PHP release and module set unpinned.\nExtensions: Full required extension set unknown\nLimitations: This confirms the PHP web component mechanism, not installation of the demonstration component or PHP in every remote monitored server. No component was created, loaded or executed. PHP presence does not establish an affected build, reachability or exploitation. Deployments, loaded modules and enabled features were not measured.\nPatch owner: Application/module maintainer for product code; PHP package/image/hosting provider and deploying operator for compatible runtime/module updates\nDownstream surface: Fusion management pages, remote-monitoring integration configuration and PHP callbacks\nRelease pin: Version-scoped/moving official documentation or source branch; immutable release pin pending\nSource accessed: 2026-10-17\nAliases: Nagios Fusion PHP components\nConditional downstream consequence: A matching PHP runtime or loaded-extension flaw reached through web/API input, imported content or PHP background jobs could cause denial of service, information disclosure or worker-level code execution. Monitoring data, application configuration and accessible integration credentials could then be read or changed. Further management actions require the configured rights and reachable services; native engines, agents, host privilege and tenant escape remain separate boundaries.\nVulnerability status: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109618: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE-2026-109619: Vulnerable in the unpatched PHP runtime scope; see the public vendor review below.\nCVE assessment limit: The assessment is limited to the stated runtime and deployment scope. No installed system, reachability or exploitation was tested.\nPublic vendor CVE review: 2026-12-01\nReviewed scope: The Nagios Fusion web subsystem on unpatched operating-system PHP. Nagios names Fusion and both CVEs in its upgrade guidance, updated 19 November; this is not a newly fixed Fusion application release.",
       "externalRef": [
         {
           "type": "ExternalRef",
@@ -15174,8 +15291,17 @@
             "https://assets.nagios.com/downloads/nagiosfusion/guides/developer/components.php"
           ],
           "comment": "Official Nagios Fusion web component subsystem PHP relationship / requirements evidence"
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://library.nagios.com/documentation/nagios-php-upgrade-what-to-know/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
         }
-      ]
+      ],
+      "software_packageVersion": "Deployments using an unpatched PHP runtime; application version alone is not the patch boundary"
     },
     {
       "type": "software_Package",
@@ -38221,8 +38347,7 @@
         "urn:php2shell:inventory:package:PHP-0017",
         "urn:php2shell:inventory:package:PHP-0018",
         "urn:php2shell:inventory:package:PHP-0025",
-        "urn:php2shell:inventory:package:PHP-0026",
-        "urn:php2shell:inventory:package:PHP-0266"
+        "urn:php2shell:inventory:package:PHP-0026"
       ],
       "security_assessedElement": "urn:php2shell:inventory:package:PHP-0649",
       "relationshipType": "affects",
@@ -38261,8 +38386,7 @@
         "urn:php2shell:inventory:package:PHP-0017",
         "urn:php2shell:inventory:package:PHP-0018",
         "urn:php2shell:inventory:package:PHP-0025",
-        "urn:php2shell:inventory:package:PHP-0026",
-        "urn:php2shell:inventory:package:PHP-0266"
+        "urn:php2shell:inventory:package:PHP-0026"
       ],
       "security_assessedElement": "urn:php2shell:inventory:package:PHP-0649",
       "relationshipType": "affects",
@@ -38299,8 +38423,6 @@
         "urn:php2shell:inventory:package:PHP-0010",
         "urn:php2shell:inventory:package:PHP-0013",
         "urn:php2shell:inventory:package:PHP-0016",
-        "urn:php2shell:inventory:package:PHP-0022",
-        "urn:php2shell:inventory:package:PHP-0023",
         "urn:php2shell:inventory:package:PHP-0027",
         "urn:php2shell:inventory:package:PHP-0118",
         "urn:php2shell:inventory:package:PHP-0120",
@@ -38315,7 +38437,6 @@
         "urn:php2shell:inventory:package:PHP-0130",
         "urn:php2shell:inventory:package:PHP-0131",
         "urn:php2shell:inventory:package:PHP-0132",
-        "urn:php2shell:inventory:package:PHP-0133",
         "urn:php2shell:inventory:package:PHP-0134",
         "urn:php2shell:inventory:package:PHP-0135",
         "urn:php2shell:inventory:package:PHP-0136",
@@ -38348,9 +38469,7 @@
         "urn:php2shell:inventory:package:PHP-0189",
         "urn:php2shell:inventory:package:PHP-0191",
         "urn:php2shell:inventory:package:PHP-0192",
-        "urn:php2shell:inventory:package:PHP-0193",
         "urn:php2shell:inventory:package:PHP-0194",
-        "urn:php2shell:inventory:package:PHP-0195",
         "urn:php2shell:inventory:package:PHP-0196",
         "urn:php2shell:inventory:package:PHP-0197",
         "urn:php2shell:inventory:package:PHP-0198",
@@ -38378,7 +38497,6 @@
         "urn:php2shell:inventory:package:PHP-0225",
         "urn:php2shell:inventory:package:PHP-0226",
         "urn:php2shell:inventory:package:PHP-0238",
-        "urn:php2shell:inventory:package:PHP-0239",
         "urn:php2shell:inventory:package:PHP-0240",
         "urn:php2shell:inventory:package:PHP-0241",
         "urn:php2shell:inventory:package:PHP-0242",
@@ -38388,7 +38506,6 @@
         "urn:php2shell:inventory:package:PHP-0246",
         "urn:php2shell:inventory:package:PHP-0247",
         "urn:php2shell:inventory:package:PHP-0248",
-        "urn:php2shell:inventory:package:PHP-0249",
         "urn:php2shell:inventory:package:PHP-0250",
         "urn:php2shell:inventory:package:PHP-0251",
         "urn:php2shell:inventory:package:PHP-0252",
@@ -38411,8 +38528,6 @@
         "urn:php2shell:inventory:package:PHP-0272",
         "urn:php2shell:inventory:package:PHP-0273",
         "urn:php2shell:inventory:package:PHP-0279",
-        "urn:php2shell:inventory:package:PHP-0280",
-        "urn:php2shell:inventory:package:PHP-0281",
         "urn:php2shell:inventory:package:PHP-0282",
         "urn:php2shell:inventory:package:PHP-0283",
         "urn:php2shell:inventory:package:PHP-0284",
@@ -38498,8 +38613,6 @@
         "urn:php2shell:inventory:package:PHP-0010",
         "urn:php2shell:inventory:package:PHP-0013",
         "urn:php2shell:inventory:package:PHP-0016",
-        "urn:php2shell:inventory:package:PHP-0022",
-        "urn:php2shell:inventory:package:PHP-0023",
         "urn:php2shell:inventory:package:PHP-0027",
         "urn:php2shell:inventory:package:PHP-0118",
         "urn:php2shell:inventory:package:PHP-0120",
@@ -38514,7 +38627,6 @@
         "urn:php2shell:inventory:package:PHP-0130",
         "urn:php2shell:inventory:package:PHP-0131",
         "urn:php2shell:inventory:package:PHP-0132",
-        "urn:php2shell:inventory:package:PHP-0133",
         "urn:php2shell:inventory:package:PHP-0134",
         "urn:php2shell:inventory:package:PHP-0135",
         "urn:php2shell:inventory:package:PHP-0136",
@@ -38547,9 +38659,7 @@
         "urn:php2shell:inventory:package:PHP-0189",
         "urn:php2shell:inventory:package:PHP-0191",
         "urn:php2shell:inventory:package:PHP-0192",
-        "urn:php2shell:inventory:package:PHP-0193",
         "urn:php2shell:inventory:package:PHP-0194",
-        "urn:php2shell:inventory:package:PHP-0195",
         "urn:php2shell:inventory:package:PHP-0196",
         "urn:php2shell:inventory:package:PHP-0197",
         "urn:php2shell:inventory:package:PHP-0198",
@@ -38577,7 +38687,6 @@
         "urn:php2shell:inventory:package:PHP-0225",
         "urn:php2shell:inventory:package:PHP-0226",
         "urn:php2shell:inventory:package:PHP-0238",
-        "urn:php2shell:inventory:package:PHP-0239",
         "urn:php2shell:inventory:package:PHP-0240",
         "urn:php2shell:inventory:package:PHP-0241",
         "urn:php2shell:inventory:package:PHP-0242",
@@ -38587,7 +38696,6 @@
         "urn:php2shell:inventory:package:PHP-0246",
         "urn:php2shell:inventory:package:PHP-0247",
         "urn:php2shell:inventory:package:PHP-0248",
-        "urn:php2shell:inventory:package:PHP-0249",
         "urn:php2shell:inventory:package:PHP-0250",
         "urn:php2shell:inventory:package:PHP-0251",
         "urn:php2shell:inventory:package:PHP-0252",
@@ -38610,8 +38718,6 @@
         "urn:php2shell:inventory:package:PHP-0272",
         "urn:php2shell:inventory:package:PHP-0273",
         "urn:php2shell:inventory:package:PHP-0279",
-        "urn:php2shell:inventory:package:PHP-0280",
-        "urn:php2shell:inventory:package:PHP-0281",
         "urn:php2shell:inventory:package:PHP-0282",
         "urn:php2shell:inventory:package:PHP-0283",
         "urn:php2shell:inventory:package:PHP-0284",
@@ -50885,6 +50991,130 @@
       ]
     },
     {
+      "type": "software_Package",
+      "spdxId": "urn:php2shell:inventory:package:PHP-0979",
+      "creationInfo": "_:creationinfo",
+      "name": "EspoCRM official Docker images (PHP security rebuilds)",
+      "software_primaryPurpose": "application",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "other",
+          "identifier": "PHP-0979"
+        }
+      ],
+      "suppliedBy": "urn:php2shell:inventory:organization:espocrm-project:7e115f756914",
+      "summary": "Pull the rebuilt image and recreate containers. The vendor lists Docker Official Image 10.0.10 and espocrm/espocrm 10.0.10 and 9.3.10 as patched.",
+      "software_packageVersion": "Rebuilt espocrm:10.0.10; espocrm/espocrm:10.0.10 and :9.3.10, announced 2026-10-22",
+      "description": "Fixed distribution or hosted-service scope related to PHP-0239 (EspoCRM).",
+      "comment": "Inventory record: PHP-0979\nParent inventory record: PHP-0239\nEvidence reviewed: 2026-12-01\nCVE-2026-109618: Fix in the specified vendor-confirmed scope.\nCVE-2026-109619: Fix in the specified vendor-confirmed scope.\nScope: Only the explicitly announced rebuilt images. Older image versions, cached images and application-only installations are excluded. Mutable version tags alone do not prove that the rebuilt image is running.\nDeployment status: Vendor-reported release or rollout; not independently tested.",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "urn:php2shell:inventory:package:PHP-0980",
+      "creationInfo": "_:creationinfo",
+      "name": "EspoCRM SaaS hosted service (patched PHP rollout)",
+      "software_primaryPurpose": "application",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "other",
+          "identifier": "PHP-0980"
+        }
+      ],
+      "suppliedBy": "urn:php2shell:inventory:organization:espocrm-project:7e115f756914",
+      "summary": "EspoCRM product developer yuri confirms that the vendor SaaS platform was patched as soon as the PHP patch was released.",
+      "software_packageVersion": "Vendor-confirmed PHP patch rollout after the 2026-10-21 release",
+      "description": "Fixed distribution or hosted-service scope related to PHP-0239 (EspoCRM).",
+      "comment": "Inventory record: PHP-0980\nParent inventory record: PHP-0239\nEvidence reviewed: 2026-12-01\nCVE-2026-109618: Fix in the specified vendor-confirmed scope.\nCVE-2026-109619: Fix in the specified vendor-confirmed scope.\nScope: Vendor-operated EspoCRM SaaS only. Independently hosted installations and Docker images are separate scopes. The completed rollout is vendor-reported, not independently measured.\nDeployment status: Vendor-reported release or rollout; not independently tested.",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "urn:php2shell:inventory:package:PHP-0981",
+      "creationInfo": "_:creationinfo",
+      "name": "WoltLab Cloud hosted service (patched PHP rollout)",
+      "software_primaryPurpose": "application",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "other",
+          "identifier": "PHP-0981"
+        }
+      ],
+      "suppliedBy": "urn:php2shell:inventory:organization:woltlab-gmbh:7d742c201944",
+      "summary": "WoltLab confirms that its Cloud service received the PHP security updates immediately after release; no customer action is required for that hosted service.",
+      "software_packageVersion": "PHP security rollout completed; official confirmation 2026-10-23",
+      "description": "Fixed distribution or hosted-service scope related to PHP-0195 (WoltLab Suite).",
+      "comment": "Inventory record: PHP-0981\nParent inventory record: PHP-0195\nEvidence reviewed: 2026-12-01\nCVE-2026-109618: Fix in the specified vendor-confirmed scope.\nCVE-2026-109619: Fix in the specified vendor-confirmed scope.\nScope: WoltLab Cloud only. Self-hosted WoltLab Suite still requires its own compatible PHP update. The later upload-progress hardening recommendation is separate from the completed fixes for the two tracked CVEs.\nDeployment status: Vendor-reported release or rollout; not independently tested.",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        }
+      ]
+    },
+    {
+      "type": "software_Package",
+      "spdxId": "urn:php2shell:inventory:package:PHP-0982",
+      "creationInfo": "_:creationinfo",
+      "name": "XenForo Cloud hosted service (patched PHP rollout)",
+      "software_primaryPurpose": "application",
+      "externalIdentifier": [
+        {
+          "type": "ExternalIdentifier",
+          "externalIdentifierType": "other",
+          "identifier": "PHP-0982"
+        }
+      ],
+      "suppliedBy": "urn:php2shell:inventory:organization:xenforo-ltd:a7eacbf8f4db",
+      "summary": "XenForo confirms that all Cloud installations were patched and identifies PHP 8.3.36 as the fixed runtime. Self-hosted installations require their own PHP update.",
+      "software_packageVersion": "PHP 8.3.36 rollout confirmed 2026-10-21",
+      "description": "Fixed distribution or hosted-service scope related to PHP-0193 (XenForo).",
+      "comment": "Inventory record: PHP-0982\nParent inventory record: PHP-0193\nEvidence reviewed: 2026-12-01\nCVE-2026-109618: Fix in the specified vendor-confirmed scope.\nCVE-2026-109619: Fix in the specified vendor-confirmed scope.\nScope: XenForo Cloud on the vendor-confirmed patched runtime only. The official announcement links the upstream advisory identifying both CVEs. No self-hosted remediation or protection from other CVEs is inferred.\nDeployment status: Vendor-reported release or rollout; not independently tested.",
+      "externalRef": [
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        },
+        {
+          "type": "ExternalRef",
+          "externalRefType": "securityAdvisory",
+          "locator": [
+            "https://www.php.net/archive/2026.php#2026-10-21-5"
+          ],
+          "comment": "Public official source reviewed 2026-12-01 for the stated product and runtime scope."
+        }
+      ]
+    },
+    {
       "type": "Relationship",
       "spdxId": "urn:php2shell:inventory:relationship:PHP-0012-provided-runtime",
       "creationInfo": "_:creationinfo",
@@ -52025,6 +52255,54 @@
       "comment": "Vendor-confirmed remediation scope separated from PHP-0157."
     },
     {
+      "type": "Relationship",
+      "spdxId": "urn:php2shell:inventory:relationship:PHP-0979",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:package:PHP-0979",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0037"
+      ],
+      "relationshipType": "hasDependency",
+      "summary": "The vendor distributes or operates this scope with the cited patched PHP runtime.",
+      "comment": "Related product PHP-0239 retains its independently assessed unpatched runtime scope."
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:php2shell:inventory:relationship:PHP-0980",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:package:PHP-0980",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0037"
+      ],
+      "relationshipType": "hasDependency",
+      "summary": "The vendor distributes or operates this scope with the cited patched PHP runtime.",
+      "comment": "Related product PHP-0239 retains its independently assessed unpatched runtime scope."
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:php2shell:inventory:relationship:PHP-0981",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:package:PHP-0981",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0037"
+      ],
+      "relationshipType": "hasDependency",
+      "summary": "The vendor distributes or operates this scope with the cited patched PHP runtime.",
+      "comment": "Related product PHP-0195 retains its independently assessed unpatched runtime scope."
+    },
+    {
+      "type": "Relationship",
+      "spdxId": "urn:php2shell:inventory:relationship:PHP-0982",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:package:PHP-0982",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0037"
+      ],
+      "relationshipType": "hasDependency",
+      "summary": "The vendor distributes or operates this scope with the cited patched PHP runtime.",
+      "comment": "Related product PHP-0193 retains its independently assessed unpatched runtime scope."
+    },
+    {
       "type": "security_VexFixedVulnAssessmentRelationship",
       "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:broadcom-esg-39404-20261022",
       "creationInfo": "_:creationinfo",
@@ -52064,6 +52342,34 @@
       "summary": "CVE-2026-109618 assessment: Vulnerable. The Drupal Association confirms that unpatched Drupal sites were exposed to both PHP CVEs and directs site owners to update PHP. The fix is in the hosting runtime, not a Drupal application release.",
       "comment": "Official public source reviewed 2026-10-26. Source: https://www.drupal.org/association/blog/after-the-php-security-release-auditing-your-drupal-sites",
       "security_actionStatement": "Update the serving PHP runtime to the vendor-supported fixed package and restart PHP workers. Hosted and container scopes must be checked separately."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0022-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0022"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "Zabbix web frontend on an affected PHP runtime. The official requirements identify both CVEs and the patched PHP versions, including PHP-FPM and mod_php; no claim is made about independently deployed runtimes.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.zabbix.com/documentation/7.4/en/manual/installation/requirements",
+      "security_actionStatement": "Update the PHP runtime serving the Zabbix frontend to a patched release or a vendor-confirmed backport. The Zabbix application version alone does not establish remediation."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0023-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0023"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "LibreNMS served by an unpatched PHP runtime. The maintainer's application-code exclusion is not an exclusion for the underlying PHP deployment, and is not recorded as a blanket Not vuln status.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://community.librenms.org/t/is-librenms-affected-by-vulnerable-to-cve-2026-109618-and-cve-2026-109619/29514/3",
+      "security_actionStatement": "The LibreNMS maintainer says the application code is not affected and no LibreNMS update is needed, but PHP must be patched. This entry remains Vulnerable only for deployments using affected PHP."
     },
     {
       "type": "security_VexAffectedVulnAssessmentRelationship",
@@ -52109,6 +52415,20 @@
     },
     {
       "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0133-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0133"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "ExpressionEngine sites served by unpatched PHP, including sites on the latest application release. The vendor identifies both CVEs and minimum patched PHP releases; it does not claim that every deployed site has been patched.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://expressionengine.com/blog/php-security-alert-what-expressionengine-site-owners-need-to-know",
+      "security_actionStatement": "Update PHP through the hosting provider; updating ExpressionEngine alone does not apply either PHP fix. Check ExpressionEngine and add-on compatibility before changing PHP branches."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
       "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0151-official-20261118",
       "creationInfo": "_:creationinfo",
       "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
@@ -52137,6 +52457,34 @@
     },
     {
       "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0193-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0193"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "XenForo installations using unpatched PHP. The official announcement links the PHP advisory for both CVEs and confirms that Cloud installations received PHP 8.3.36. The hosted fix does not apply to independently hosted installations.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/. Supporting upstream advisory: https://www.php.net/archive/2026.php#2026-10-21-5",
+      "security_actionStatement": "Self-hosted XenForo requires a patched PHP runtime. The completed XenForo Cloud rollout is assessed separately in PHP-0982; temporary mitigations are not complete protection."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0195-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0195"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "Self-hosted WoltLab Suite on unpatched PHP. The official post names both CVEs and distinguishes the already patched Cloud service from customer-managed runtimes.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/",
+      "security_actionStatement": "Update the PHP runtime serving self-hosted WoltLab Suite; application or plugin updates do not apply the PHP fixes. The completed WoltLab Cloud rollout is assessed separately in PHP-0981."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
       "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0221-official-20261026",
       "creationInfo": "_:creationinfo",
       "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
@@ -52162,6 +52510,76 @@
       "summary": "CVE-2026-109618 assessment: Vulnerable. SuiteCRM confirms that both CVEs affect self-hosted installations running unpatched PHP. Updating SuiteCRM alone does not fix PHP. Vendor-hosted SuiteCRM is separately confirmed patched.",
       "comment": "Official public source reviewed 2026-10-26. Source: https://suitecrm.com/critical-php-security-release/",
       "security_actionStatement": "Update the serving PHP runtime to the vendor-supported fixed package and restart PHP workers. Hosted and container scopes must be checked separately."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0239-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0239"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "EspoCRM on unpatched PHP. Product developer yuri advises shutting down or mitigating until PHP is updated. The vendor confirms separate Docker rebuilds and a completed SaaS rollout; an application-only upgrade does not establish a PHP fix.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619",
+      "security_actionStatement": "Update the PHP runtime serving independently hosted EspoCRM. The confirmed rebuilt Docker images are PHP-0979 and the patched vendor SaaS service is PHP-0980."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0249-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0249"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "Faveo Helpdesk deployments, including Community Edition, using an affected PHP runtime. The vendor names both CVEs and directs all Faveo users to update PHP; no fixed Community application version or completed hosted rollout is established by this notice.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.faveohelpdesk.com/php-security-vulnerability-faveo-user-advisory/",
+      "security_actionStatement": "Apply PHP security updates compatible with the installed Faveo release and verify the web-serving runtime. Updating Faveo application code alone does not fix either PHP vulnerability."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0266-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0266"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "Self-hosted WHMCS using unpatched PHP. The vendor explicitly identifies both CVEs as PHP runtime issues, publishes fixed PHP branches and distinguishes customer-managed servers from WHMCS Cloud.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://blog.whmcs.com/133799/php-cve-2026-109618-and-cve-2026-109619-our-response-and-what-whmcs-customers-need-to-do",
+      "security_actionStatement": "Install the PHP security updates on the server hosting WHMCS, or have the hosting provider do so. The vendor's Cloud patching statement does not establish remediation of this self-hosted entry."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0280-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0280"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "The Nagios XI web subsystem on unpatched operating-system PHP. Nagios names XI and both CVEs in its upgrade guidance, updated 19 November; an application or configuration-wizard update alone is not the runtime fix.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://library.nagios.com/documentation/nagios-php-upgrade-what-to-know/",
+      "security_actionStatement": "Apply the Linux vendor's PHP security updates and verify that both CVE fixes are installed. Nagios advises migrating to a newer OS instead of changing PHP 7.x to 8.x in place."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:affects:php-0281-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0281"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "The Nagios Fusion web subsystem on unpatched operating-system PHP. Nagios names Fusion and both CVEs in its upgrade guidance, updated 19 November; this is not a newly fixed Fusion application release.",
+      "summary": "CVE-2026-109618 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://library.nagios.com/documentation/nagios-php-upgrade-what-to-know/",
+      "security_actionStatement": "Apply the Linux vendor's PHP security updates and verify that both CVE fixes are installed. Nagios advises migrating to a newer OS instead of changing PHP 7.x to 8.x in place."
     },
     {
       "type": "security_VexAffectedVulnAssessmentRelationship",
@@ -54984,6 +55402,58 @@
     },
     {
       "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0979-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0979"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "Only the explicitly announced rebuilt images. Older image versions, cached images and application-only installations are excluded. Mutable version tags alone do not prove that the rebuilt image is running.",
+      "summary": "CVE-2026-109618 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619\nAction statement: Pull the rebuilt image and recreate containers. The vendor lists Docker Official Image 10.0.10 and espocrm/espocrm 10.0.10 and 9.3.10 as patched."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0980-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0980"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "Vendor-operated EspoCRM SaaS only. Independently hosted installations and Docker images are separate scopes. The completed rollout is vendor-reported, not independently measured.",
+      "summary": "CVE-2026-109618 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619\nAction statement: EspoCRM product developer yuri confirms that the vendor SaaS platform was patched as soon as the PHP patch was released."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0981-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0981"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "WoltLab Cloud only. Self-hosted WoltLab Suite still requires its own compatible PHP update. The later upload-progress hardening recommendation is separate from the completed fixes for the two tracked CVEs.",
+      "summary": "CVE-2026-109618 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/\nAction statement: WoltLab confirms that its Cloud service received the PHP security updates immediately after release; no customer action is required for that hosted service."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:php-0982-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0982"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "XenForo Cloud on the vendor-confirmed patched runtime only. The official announcement links the upstream advisory identifying both CVEs. No self-hosted remediation or protection from other CVEs is inferred.",
+      "summary": "CVE-2026-109618 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/. Supporting upstream advisory: https://www.php.net/archive/2026.php#2026-10-21-5\nAction statement: XenForo confirms that all Cloud installations were patched and identifies PHP 8.3.36 as the fixed runtime. Self-hosted installations require their own PHP update."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
       "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109618:fixedIn:serversideup-v5-0-2-20261021",
       "creationInfo": "_:creationinfo",
       "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109618",
@@ -55132,6 +55602,34 @@
     },
     {
       "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0022-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0022"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "Zabbix web frontend on an affected PHP runtime. The official requirements identify both CVEs and the patched PHP versions, including PHP-FPM and mod_php; no claim is made about independently deployed runtimes.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.zabbix.com/documentation/7.4/en/manual/installation/requirements",
+      "security_actionStatement": "Update the PHP runtime serving the Zabbix frontend to a patched release or a vendor-confirmed backport. The Zabbix application version alone does not establish remediation."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0023-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0023"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "LibreNMS served by an unpatched PHP runtime. The maintainer's application-code exclusion is not an exclusion for the underlying PHP deployment, and is not recorded as a blanket Not vuln status.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://community.librenms.org/t/is-librenms-affected-by-vulnerable-to-cve-2026-109618-and-cve-2026-109619/29514/3",
+      "security_actionStatement": "The LibreNMS maintainer says the application code is not affected and no LibreNMS update is needed, but PHP must be patched. This entry remains Vulnerable only for deployments using affected PHP."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
       "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0024-official-20261026",
       "creationInfo": "_:creationinfo",
       "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
@@ -55174,6 +55672,20 @@
     },
     {
       "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0133-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0133"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "ExpressionEngine sites served by unpatched PHP, including sites on the latest application release. The vendor identifies both CVEs and minimum patched PHP releases; it does not claim that every deployed site has been patched.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://expressionengine.com/blog/php-security-alert-what-expressionengine-site-owners-need-to-know",
+      "security_actionStatement": "Update PHP through the hosting provider; updating ExpressionEngine alone does not apply either PHP fix. Check ExpressionEngine and add-on compatibility before changing PHP branches."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
       "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0151-official-20261118",
       "creationInfo": "_:creationinfo",
       "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
@@ -55202,6 +55714,34 @@
     },
     {
       "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0193-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0193"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "XenForo installations using unpatched PHP. The official announcement links the PHP advisory for both CVEs and confirms that Cloud installations received PHP 8.3.36. The hosted fix does not apply to independently hosted installations.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/. Supporting upstream advisory: https://www.php.net/archive/2026.php#2026-10-21-5",
+      "security_actionStatement": "Self-hosted XenForo requires a patched PHP runtime. The completed XenForo Cloud rollout is assessed separately in PHP-0982; temporary mitigations are not complete protection."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0195-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0195"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "Self-hosted WoltLab Suite on unpatched PHP. The official post names both CVEs and distinguishes the already patched Cloud service from customer-managed runtimes.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/",
+      "security_actionStatement": "Update the PHP runtime serving self-hosted WoltLab Suite; application or plugin updates do not apply the PHP fixes. The completed WoltLab Cloud rollout is assessed separately in PHP-0981."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
       "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0221-official-20261026",
       "creationInfo": "_:creationinfo",
       "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
@@ -55227,6 +55767,76 @@
       "summary": "CVE-2026-109619 assessment: Vulnerable. SuiteCRM confirms that both CVEs affect self-hosted installations running unpatched PHP. Updating SuiteCRM alone does not fix PHP. Vendor-hosted SuiteCRM is separately confirmed patched.",
       "comment": "Official public source reviewed 2026-10-26. Source: https://suitecrm.com/critical-php-security-release/",
       "security_actionStatement": "Update the serving PHP runtime to the vendor-supported fixed package and restart PHP workers. Hosted and container scopes must be checked separately."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0239-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0239"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "EspoCRM on unpatched PHP. Product developer yuri advises shutting down or mitigating until PHP is updated. The vendor confirms separate Docker rebuilds and a completed SaaS rollout; an application-only upgrade does not establish a PHP fix.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619",
+      "security_actionStatement": "Update the PHP runtime serving independently hosted EspoCRM. The confirmed rebuilt Docker images are PHP-0979 and the patched vendor SaaS service is PHP-0980."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0249-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0249"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "Faveo Helpdesk deployments, including Community Edition, using an affected PHP runtime. The vendor names both CVEs and directs all Faveo users to update PHP; no fixed Community application version or completed hosted rollout is established by this notice.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.faveohelpdesk.com/php-security-vulnerability-faveo-user-advisory/",
+      "security_actionStatement": "Apply PHP security updates compatible with the installed Faveo release and verify the web-serving runtime. Updating Faveo application code alone does not fix either PHP vulnerability."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0266-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0266"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "Self-hosted WHMCS using unpatched PHP. The vendor explicitly identifies both CVEs as PHP runtime issues, publishes fixed PHP branches and distinguishes customer-managed servers from WHMCS Cloud.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://blog.whmcs.com/133799/php-cve-2026-109618-and-cve-2026-109619-our-response-and-what-whmcs-customers-need-to-do",
+      "security_actionStatement": "Install the PHP security updates on the server hosting WHMCS, or have the hosting provider do so. The vendor's Cloud patching statement does not establish remediation of this self-hosted entry."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0280-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0280"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "The Nagios XI web subsystem on unpatched operating-system PHP. Nagios names XI and both CVEs in its upgrade guidance, updated 19 November; an application or configuration-wizard update alone is not the runtime fix.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://library.nagios.com/documentation/nagios-php-upgrade-what-to-know/",
+      "security_actionStatement": "Apply the Linux vendor's PHP security updates and verify that both CVE fixes are installed. Nagios advises migrating to a newer OS instead of changing PHP 7.x to 8.x in place."
+    },
+    {
+      "type": "security_VexAffectedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:affects:php-0281-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0281"
+      ],
+      "relationshipType": "affects",
+      "security_statusNotes": "The Nagios Fusion web subsystem on unpatched operating-system PHP. Nagios names Fusion and both CVEs in its upgrade guidance, updated 19 November; this is not a newly fixed Fusion application release.",
+      "summary": "CVE-2026-109619 assessment: Vulnerable in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://library.nagios.com/documentation/nagios-php-upgrade-what-to-know/",
+      "security_actionStatement": "Apply the Linux vendor's PHP security updates and verify that both CVE fixes are installed. Nagios advises migrating to a newer OS instead of changing PHP 7.x to 8.x in place."
     },
     {
       "type": "security_VexAffectedVulnAssessmentRelationship",
@@ -58033,6 +58643,58 @@
       "security_statusNotes": "Fix: X-Cart confirms it applied patched PHP builds to its hosted stores running PHP 7.4 or newer for both PHP2Shell CVEs.",
       "summary": "CVE-2026-109619 assessment: Fix",
       "comment": "Official public sources reviewed 2026-11-18. https://www.x-cart.com/php2shell-what-we-patched-and-what-you-need-to-do.html\nAction: Limited to vendor-hosted stores covered by the published patch confirmation. Self-hosted installations and pending legacy store/runtime upgrades are excluded; confirm an individual legacy store with X-Cart Support. Exact package builds are not published."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0979-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0979"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "Only the explicitly announced rebuilt images. Older image versions, cached images and application-only installations are excluded. Mutable version tags alone do not prove that the rebuilt image is running.",
+      "summary": "CVE-2026-109619 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619\nAction statement: Pull the rebuilt image and recreate containers. The vendor lists Docker Official Image 10.0.10 and espocrm/espocrm 10.0.10 and 9.3.10 as patched."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0980-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0980"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "Vendor-operated EspoCRM SaaS only. Independently hosted installations and Docker images are separate scopes. The completed rollout is vendor-reported, not independently measured.",
+      "summary": "CVE-2026-109619 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://forum.espocrm.com/forum/general/128297-cve-2026-109618-cve-2026-109619\nAction statement: EspoCRM product developer yuri confirms that the vendor SaaS platform was patched as soon as the PHP patch was released."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0981-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0981"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "WoltLab Cloud only. Self-hosted WoltLab Suite still requires its own compatible PHP update. The later upload-progress hardening recommendation is separate from the completed fixes for the two tracked CVEs.",
+      "summary": "CVE-2026-109619 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://www.woltlab.com/community/thread/320719-update-on-the-php-security-vulnerabilities-php2shell-including-new-recommendatio/\nAction statement: WoltLab confirms that its Cloud service received the PHP security updates immediately after release; no customer action is required for that hosted service."
+    },
+    {
+      "type": "security_VexFixedVulnAssessmentRelationship",
+      "spdxId": "urn:php2shell:inventory:vex:CVE-2026-109619:fixedIn:php-0982-official-20261201",
+      "creationInfo": "_:creationinfo",
+      "from": "urn:php2shell:inventory:vulnerability:CVE-2026-109619",
+      "to": [
+        "urn:php2shell:inventory:package:PHP-0982"
+      ],
+      "relationshipType": "fixedIn",
+      "security_statusNotes": "XenForo Cloud on the vendor-confirmed patched runtime only. The official announcement links the upstream advisory identifying both CVEs. No self-hosted remediation or protection from other CVEs is inferred.",
+      "summary": "CVE-2026-109619 assessment: Fix in the stated runtime scope",
+      "comment": "Official sources reviewed 2026-12-01: https://xenforo.com/community/threads/psa-update-your-php-immediately.240896/. Supporting upstream advisory: https://www.php.net/archive/2026.php#2026-10-21-5\nAction statement: XenForo confirms that all Cloud installations were patched and identifies PHP 8.3.36 as the fixed runtime. Self-hosted installations require their own PHP update."
     },
     {
       "type": "security_VexFixedVulnAssessmentRelationship",
